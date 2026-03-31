@@ -1,4 +1,4 @@
-## Hi there, I'm Sam ! 👋
+### Hi there, I'm Sam ! 👋
 
 🎓 **Student @ Delhi Technological University (DTU) — Computer Science & Engineering**
 
